@@ -1,0 +1,12 @@
+{
+  "name": "pinoy-care-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static frontend recreation of The Qlean cleaning website",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node --check app.js && node --check server.mjs && node --check scripts/build.mjs"
+  }
+}

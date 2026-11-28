@@ -1,0 +1,73 @@
+/* Pinoy Care identity, using the existing layouts and motion rules. */
+:root{--brand-cream:#fff4e5;--brand-orange-soft:#fff0e9}
+.site-header{border-top:4px solid var(--brand-gold)}
+.brand>span{display:block}
+.brand small{display:block;font-family:var(--body);font-size:9px;letter-spacing:.055em;font-weight:500;margin-top:9px;text-transform:uppercase;line-height:1.3}
+.desktop-nav{gap:24px}
+.eyebrow{color:var(--blue);font-weight:650}
+.eyebrow:before{content:'';display:inline-block;width:6px;height:6px;margin-right:10px;border-radius:50%;background:var(--brand-gold);vertical-align:2px}
+.hero-brand{position:absolute;top:16%;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;color:#fff;text-align:left;z-index:2;white-space:nowrap}
+.hero-brand img{width:48px;height:48px;object-fit:contain}
+.hero-brand>span{font-size:22px;font-weight:650;line-height:1.2;letter-spacing:-.03em}
+.hero-brand small{display:block;font-size:10px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;margin-top:5px}
+.service-card>svg{background:var(--brand-orange-soft);padding:10px;border-radius:18px}
+.service-card h3{color:var(--brand-navy)}
+.read-more{color:var(--blue)}
+.image-caption{border-bottom:5px solid var(--brand-orange)}
+.plans{background:linear-gradient(135deg,#fff6e9 0%,#fff1e7 50%,#fff9ee 100%)}
+.price-card{border-top:3px solid var(--brand-gold)}
+.price-card.featured{border-top-color:var(--brand-orange)}
+.price-card.featured h3,.price-card.featured .price{color:var(--blue)}
+.price-button{background:var(--brand-navy)}
+.pricing-note{text-align:center;color:var(--muted);font-size:13px;margin-top:25px}
+.ceo-quote .person-name{color:var(--blue)}
+.person-name:before{content:'';display:block;width:40px;height:3px;border-radius:2px;background:var(--brand-gold);margin:0 auto 20px}
+.stat strong{font-size:clamp(34px,3vw,54px)}
+.stats{top:61.3%;bottom:4.7%;height:34%;width:122%;right:12.5%}
+.stats .stat{min-height:0}
+.clients{border-bottom:1px solid var(--line);padding-bottom:35px}
+.care-pillar{font-size:18px;font-family:var(--heading);font-weight:600;letter-spacing:-.035em;color:var(--brand-navy)}
+.care-pillar:before{content:'\2726';color:var(--brand-orange);margin-right:12px;font-size:22px}
+.clients-label{color:var(--blue)}
+.clients-label:before{background:var(--brand-gold)}
+.testimonial-panel{border-top:4px solid var(--brand-gold)}
+.testimonial-panel .eyebrow{color:var(--brand-gold)}
+.testimonial-panel .eyebrow:before{background:var(--brand-orange)}
+.quote-mark{color:var(--brand-gold)}
+.avatar{font-size:0;background:#fff url('assets/brand-logo.png') center/contain no-repeat;border:2px solid var(--brand-gold)}
+.testimonial-name{color:var(--brand-gold)}
+.testimonial-dots .selected{background:var(--brand-gold);border-color:var(--brand-gold)}
+.blog{background:var(--brand-cream)}
+.blog-image time{background:var(--brand-navy);border-bottom:3px solid var(--brand-gold)}
+.blog-meta{color:var(--blue)}
+.blog-card{border-bottom:3px solid #ffa51c66}
+.footer-logo-link{display:flex;align-items:center;gap:15px;margin-bottom:30px;color:#fff}
+.footer-logo-link img{width:86px;height:86px;object-fit:contain}
+.footer-logo-link>span{font-family:var(--heading);font-size:30px;line-height:1.2;font-weight:650;letter-spacing:-.035em}
+.footer-logo-link small{display:block;font-family:var(--body);font-size:10px;letter-spacing:.07em;margin-top:7px;font-weight:400;color:#e0dce7;text-transform:uppercase}
+.footer-grid .footer-brand-block h2{font-size:36px}
+footer{border-top:5px solid var(--brand-gold)}
+.footer-grid h3{color:var(--brand-gold)}
+.footer-enquiry{display:block;border:1px solid var(--brand-gold);border-radius:30px;background:var(--brand-gold);color:var(--brand-navy);font-size:14px;padding:12px 20px;margin-top:20px}
+.footer-enquiry:hover{background:var(--brand-orange);color:white;border-color:var(--brand-orange)}
+.footer-grid .footer-contact{display:block;margin-top:18px;color:#e0dce7}
+.footer-bottom{margin-top:85px}
+.footer-bottom a:hover{color:var(--brand-gold)}
+.menu-panel{border-top:5px solid var(--brand-gold)}
+.menu-contact p{color:var(--blue)}
+dialog{border-top:5px solid var(--brand-gold)}
+.dialog-brand{display:flex;align-items:center;gap:10px;padding-bottom:20px;margin-bottom:25px;border-bottom:1px solid var(--line)}
+.dialog-brand img{width:42px;height:42px;object-fit:contain}
+.dialog-brand>span{font-family:var(--heading);font-weight:650;font-size:19px;letter-spacing:-.03em;line-height:1.3}
+.dialog-brand small{display:block;font-family:var(--body);font-size:9px;letter-spacing:.07em;font-weight:400;margin-top:3px;text-transform:uppercase}
+.product .bottle,.product:nth-child(2) .bottle,.product:nth-child(3) .bottle{background:var(--brand-gold)}
+.product:nth-child(2) .bottle{background:var(--brand-orange)}
+.product:nth-child(3) .bottle{background:var(--brand-navy)}
+.bottle:after{content:'';height:42px;top:30px;left:6px;right:6px;background:#fff url('assets/brand-logo.png') center/contain no-repeat;border-radius:50%;padding:0}
+.toast{background:var(--brand-navy);border-left:4px solid var(--brand-gold)}
+.back-to-top{border-bottom:3px solid var(--brand-gold)}
+@media(min-width:1001px) and (max-width:1150px){.desktop-nav{gap:16px}.brand{font-size:23px}.brand-logo{width:58px;height:58px}.header-actions{gap:16px}.site-header{gap:18px}}
+@media(max-width:1000px){.care-pillar{font-size:16px}.care-pillar:before{margin-right:6px}.hero-brand{top:12%}.hero-brand>span{font-size:18px}.hero-brand small{font-size:8px}.hero-brand img{width:38px;height:38px}.footer-logo-link>span{font-size:24px}.footer-logo-link img{width:65px;height:65px}.footer-grid .footer-brand-block h2{font-size:30px}.footer-grid{grid-template-columns:1.3fr 1fr 1fr;gap:30px}}
+@media(max-width:700px){.brand small{font-size:7px;letter-spacing:0;max-width:130px;margin-top:5px}.site-header{gap:12px}.hero-brand{top:25px}.hero-brand img{width:38px;height:38px}.hero-brand>span{font-size:17px}.hero-brand small{font-size:8px}.hero-live{padding-top:130px}.service-card>svg{padding:8px;border-radius:14px}.clients{grid-template-columns:1fr;gap:25px}.clients-label{grid-column:auto}.care-pillar{font-size:20px}.stats .stat{padding:18px 12px}.stat h3{font-size:12px}.stat strong{font-size:38px}.stat p{font-size:10px}.footer-grid{grid-template-columns:1fr 1fr;gap:35px 25px}.footer-brand-block{grid-column:1/-1}.footer-logo-link{margin-bottom:20px}.footer-logo-link img{width:70px;height:70px}.footer-logo-link>span{font-size:28px}.footer-logo-link small{font-size:9px}.footer-grid .footer-brand-block h2{font-size:35px}.footer-enquiry{font-size:12px;padding:10px 15px}.footer-bottom{margin-top:55px}.menu-panel .brand small{font-size:8px}}
+@media(max-width:360px){.brand{font-size:20px}.brand-logo{width:50px;height:50px}.header-actions{gap:12px}.brand small{font-size:6px}.hero-live h1{font-size:37px}.footer-logo-link>span{font-size:25px}}
+@media(max-width:700px){.stats{gap:11px}.stats .stat{padding:10px;min-height:0}.stat h3{font-size:11px;line-height:1.3;white-space:nowrap}.stat strong{font-size:32px;line-height:1.3}.stat p{font-size:10px;line-height:1.4}.about-copy h2 br:after,.ceo-quote h2 br:after{content:' '}}
