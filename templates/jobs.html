@@ -1,0 +1,79 @@
+<div class="jobs-page">
+  <section class="jobs-title" id="application" aria-labelledby="jobs-heading">
+    <div class="jobs-container jobs-title-inner">
+      <div>
+        <h1 id="jobs-heading">Jobs</h1>
+        <p>Find work that fits your skills. Explore our roles and share your experience, location, and availability.</p>
+      </div>
+      <a class="jobs-apply-link" href="#application">Apply for cleaning work</a>
+    </div>
+  </section>
+  <div class="jobs-container jobs-layout" id="jobs">
+    <section class="jobs-listing" id="job-list" aria-label="Cleaning work with Filipino Care" tabindex="-1">
+      <p class="jobs-results" id="jobs-results" role="status" aria-live="polite" hidden></p>
+      <div class="jobs-cards">
+        <article class="job-card" data-job-card>
+          <a class="job-image" href="jobs.html?role=Home%20cleaning#application" aria-label="Apply for home cleaning work"><img src="assets/lady-blog-1.jpg" alt="Cleaner vacuuming a bright living room" width="410" height="315" fetchpriority="high"></a>
+          <div class="job-copy">
+            <a class="job-category" href="jobs.html?q=Home#jobs" data-job-filter="Home">Home care</a>
+            <h2><a href="jobs.html?role=Home%20cleaning#application">Home cleaning</a></h2>
+            <p>Help keep homes fresh and welcoming with dusting, vacuuming, and everyday care.</p>
+            <div class="job-meta"><span>Filipino Care</span><a class="article-more" href="jobs.html?role=Home%20cleaning#application" aria-label="Apply for home cleaning work">Apply Now</a></div>
+          </div>
+        </article>
+        <article class="job-card" data-job-card>
+          <a class="job-image" href="jobs.html?role=Kitchen%20%26%20bathroom%20cleaning#application" aria-label="Apply for kitchen and bathroom cleaning work"><img src="assets/lady-blog-2.jpg" alt="Cleaner wiping a kitchen counter" loading="lazy" width="410" height="315"></a>
+          <div class="job-copy">
+            <a class="job-category" href="jobs.html?q=Kitchen#jobs" data-job-filter="Kitchen">Everyday cleaning</a>
+            <h2><a href="jobs.html?role=Kitchen%20%26%20bathroom%20cleaning#application">Kitchen &amp; bathroom cleaning</a></h2>
+            <p>Bring your attention to detail to the spaces that need a little extra care.</p>
+            <div class="job-meta"><span>Filipino Care</span><a class="article-more" href="jobs.html?role=Kitchen%20%26%20bathroom%20cleaning#application" aria-label="Apply for kitchen and bathroom cleaning work">Apply Now</a></div>
+          </div>
+        </article>
+        <article class="job-card" data-job-card>
+          <a class="job-image" href="jobs.html?role=Deep%20%26%20upholstery%20cleaning#application" aria-label="Apply for deep and upholstery cleaning work"><img src="assets/lady-blog-3.jpg" alt="Cleaner using an upholstery cleaning tool on a sofa" loading="lazy" width="410" height="315"></a>
+          <div class="job-copy">
+            <a class="job-category" href="jobs.html?q=Specialist#jobs" data-job-filter="Specialist">Specialist care</a>
+            <h2><a href="jobs.html?role=Deep%20%26%20upholstery%20cleaning#application">Deep &amp; upholstery cleaning</a></h2>
+            <p>Put your cleaning experience to work on thorough refreshes and specialist fabric care.</p>
+            <div class="job-meta"><span>Filipino Care</span><a class="article-more" href="jobs.html?role=Deep%20%26%20upholstery%20cleaning#application" aria-label="Apply for deep and upholstery cleaning work">Apply Now</a></div>
+          </div>
+        </article>
+      </div>
+      <div class="jobs-empty" hidden>
+        <h2>No matching work found</h2>
+        <p>Try “home”, “kitchen”, or “upholstery”, or tell us about the work you’re looking for.</p>
+        <button type="button" class="jobs-clear">View all work</button>
+        <a href="#application">Make a general application</a>
+      </div>
+      <nav class="jobs-pagination" aria-label="Job listing pages" hidden></nav>
+    </section>
+    <aside class="jobs-sidebar" aria-label="Find work">
+      <section aria-labelledby="jobs-search-heading">
+        <h2 id="jobs-search-heading">Search</h2>
+        <form class="jobs-search" role="search" action="jobs.html#jobs" method="get">
+          <label class="jobs-sr-only" for="jobs-query">Search cleaning work</label>
+          <button type="submit" aria-label="Search cleaning work"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button>
+          <input type="search" id="jobs-query" name="q" placeholder="Search …" maxlength="120" aria-controls="job-list">
+        </form>
+        <button type="button" class="jobs-clear jobs-search-clear" hidden>Clear search</button>
+      </section>
+      <section class="jobs-recent" aria-labelledby="jobs-recent-heading">
+        <h2 id="jobs-recent-heading">Find work</h2>
+        <a class="jobs-recent-item" href="jobs.html?role=Home%20cleaning#application">
+          <img src="assets/lady-blog-1.jpg" alt="" width="100" height="100" loading="lazy">
+          <div><p>Home care <span>· Filipino Care</span></p><h3>Home cleaning</h3></div>
+        </a>
+        <a class="jobs-recent-item" href="jobs.html?role=Deep%20%26%20upholstery%20cleaning#application">
+          <img src="assets/lady-blog-3.jpg" alt="" width="100" height="100" loading="lazy">
+          <div><p>Specialist care <span>· Filipino Care</span></p><h3>Deep &amp; upholstery cleaning</h3></div>
+        </a>
+      </section>
+      <a class="jobs-promo" href="#application" aria-label="Work with Filipino Care: prepare your application">
+        <img class="jobs-promo-photo" src="assets/lady-contact.jpg" alt="A smiling cleaner holding a basket of supplies" width="660" height="630" loading="lazy">
+        <span class="jobs-promo-brand"><img src="assets/brand-logo.png" alt="" width="60" height="60"><span>Filipino Care<small>Work with us</small></span></span>
+      </a>
+    </aside>
+  </div>
+</div>
+<template id="care-application-template">{{job-form}}</template>

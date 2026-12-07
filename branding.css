@@ -1,4 +1,4 @@
-/* Pinoy Care identity, using the existing layouts and motion rules. */
+/* Filipino Care identity, using the existing layouts and motion rules. */
 :root{--brand-cream:#fff4e5;--brand-orange-soft:#fff0e9}
 .site-header{border-top:4px solid var(--brand-gold)}
 .brand>span{display:block}

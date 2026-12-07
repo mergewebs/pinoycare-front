@@ -3,3 +3,5 @@ node_modules/
 artifacts/
 assets/reference-*
 .DS_Store
+*.log
+Thumbs.db

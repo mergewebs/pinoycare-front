@@ -1,0 +1,31 @@
+<section class="lady-contact lady-section" id="enquiry" aria-labelledby="home-enquiry-heading">
+  <div class="container contact-layout">
+    <div class="contact-intro reveal">
+      <p class="eyebrow">A little care goes a long way</p>
+      <h2 id="home-enquiry-heading">A fresh start for<br><span>your everyday.</span></h2>
+      <p class="enquiry-intro-description">A helping hand for your home. A new opportunity for you. Let’s find your perfect fit.</p>
+      <figure class="enquiry-photo"><img src="assets/lady-contact.jpg" alt="Smiling cleaner holding a basket of cleaning supplies" loading="lazy" width="660" height="630"><figcaption><svg aria-hidden="true"><use href="#sparkle"/></svg>Filipino warmth. Personal care.</figcaption></figure>
+    </div>
+    <div class="contact-form-card reveal" data-enquiry-card>
+      {{enquiry-choice}}
+      <div data-cleaner-panel>
+        <h3>Let’s care for your space.</h3>
+        <p class="enquiry-card-description">Tell us a little about the help you need.</p>
+        <form id="inline-enquiry">
+          <div class="home-enquiry-fields">
+            <label class="field">Your name<input name="name" autocomplete="name" placeholder="Full name" required maxlength="100"></label>
+            <label class="field">Phone <span>(optional)</span><input name="phone" type="tel" autocomplete="tel" placeholder="+34 600 000 000"></label>
+            <label class="field full">Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+            <label class="field">Cleaning service<select name="service">{{service-options}}</select></label>
+            <label class="field">Preferred date <span>(optional)</span><input name="date" type="date"></label>
+            <label class="field full">Subject <span>(optional)</span><input name="subject" placeholder="How can we help?" maxlength="150"></label>
+            <label class="field full">Your message<textarea name="message" placeholder="Your area, your rooms, and the care you’re looking for…" required maxlength="2000"></textarea></label>
+          </div>
+          <button class="button" type="submit">Prepare my enquiry <span aria-hidden="true">↗</span></button>
+          <p class="form-note">Prepare and download your enquiry. No message is sent.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="container lady-promise-strip reveal"><span>Filipino warmth</span><span>Thoughtful details</span><span>Your home, cared for</span><img src="assets/brand-logo.png" alt="Filipino Care" width="55" height="55"></div>
+</section>

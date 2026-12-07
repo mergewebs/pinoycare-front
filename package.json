@@ -1,12 +1,15 @@
 {
-  "name": "pinoy-care-frontend",
+  "name": "filipino-care-frontend",
   "version": "1.0.0",
   "private": true,
-  "description": "Static frontend recreation of The Qlean cleaning website",
+  "type": "module",
+  "description": "Multi-page static Filipino Care cleaning website",
   "scripts": {
     "dev": "node server.mjs",
     "start": "node server.mjs",
     "build": "node scripts/build.mjs",
-    "check": "node --check app.js && node --check server.mjs && node --check scripts/build.mjs"
+    "pages": "node scripts/pages.mjs",
+    "check": "node --check app.js && node --check navigation.js && node --check jobs.js && node --check site-data.js && node --check server.mjs && node --check scripts/build.mjs && node --check scripts/pages.mjs && node --test scripts/pages.test.mjs",
+    "verify": "node scripts/verify.mjs"
   }
 }

@@ -1,0 +1,33 @@
+
+<div class="lady-opening">
+  <section class="lady-hero" aria-labelledby="hero-heading" aria-roledescription="carousel">
+    <div class="lady-hero-image"><div class="hero-photo-frame"><img id="lady-hero-photo" src="assets/lady-hero.jpg" alt="A professional cleaner carefully wiping a windowsill" width="1170" height="858" fetchpriority="high"></div><div class="hero-photo-frame"><img id="lady-hero-photo-secondary" src="assets/lady-contact.jpg" alt="A smiling cleaner holding a basket of cleaning supplies" width="660" height="630" fetchpriority="high"></div></div>
+    <div class="lady-hero-copy"><p class="eyebrow">Filipino Care · Filipino domestic service</p><div class="hero-heading-stage"><h1 id="hero-heading">Keeping your<br>home spotless</h1></div><div class="hero-description-stage"><p id="hero-description">A little Filipino warmth. Thoughtful cleaning for the place you call home.</p></div><div class="hero-ctas"><button class="button" data-book="" data-care-dialog="cleaner" aria-haspopup="dialog" aria-controls="content-dialog">Find a Cleaner</button><a class="secondary-link" href="jobs.html#application" data-care-dialog="work" aria-haspopup="dialog" aria-controls="content-dialog">Find work</a></div></div>
+    <div class="hero-slide-dots" role="group" aria-label="Choose a featured service"><button data-hero-slide="0" aria-label="Home cleaning" aria-pressed="true" class="selected"></button><button data-hero-slide="1" aria-label="Kitchen care" aria-pressed="false"></button><button data-hero-slide="2" aria-label="Everyday cleaning" aria-pressed="false"></button></div>
+  </section>
+  <section class="container reference-services" id="services" aria-label="Home cleaning services">
+    <a class="reference-service reveal" href="#services" data-service="Spring cleaning" aria-labelledby="spring-cleaning-title">
+      <span class="reference-service-number" aria-hidden="true">01</span>
+      <div class="reference-service-heading"><svg aria-hidden="true"><use href="#spring-cleaning-icon"/></svg><h2 id="spring-cleaning-title">Spring cleaning</h2></div>
+      <p>A fresh start for your whole home, with thoughtful care from room to room.</p>
+      <span class="reference-service-more"><span>Read More</span><svg viewBox="0 0 32 20" aria-hidden="true"><path d="M2 10h26m-7-7 7 7-7 7"/></svg></span>
+    </a>
+    <a class="reference-service reveal" href="#services" data-service="Partial cleaning" aria-labelledby="partial-cleaning-title">
+      <span class="reference-service-number" aria-hidden="true">02</span>
+      <div class="reference-service-heading"><svg aria-hidden="true"><use href="#partial-cleaning-icon"/></svg><h2 id="partial-cleaning-title">Partial cleaning</h2></div>
+      <p>A little extra attention for the rooms and everyday spaces you choose.</p>
+      <span class="reference-service-more"><span>Read More</span><svg viewBox="0 0 32 20" aria-hidden="true"><path d="M2 10h26m-7-7 7 7-7 7"/></svg></span>
+    </a>
+    <a class="reference-service reveal" href="#services" data-service="Window washing" aria-labelledby="window-washing-title">
+      <span class="reference-service-number" aria-hidden="true">03</span>
+      <div class="reference-service-heading"><svg aria-hidden="true"><use href="#window-washing-icon"/></svg><h2 id="window-washing-title">Window washing</h2></div>
+      <p>Let the light in with care for accessible windows, frames, and sills.</p>
+      <span class="reference-service-more"><span>Read More</span><svg viewBox="0 0 32 20" aria-hidden="true"><path d="M2 10h26m-7-7 7 7-7 7"/></svg></span>
+    </a>
+  </section>
+</div>
+<section class="lady-about lady-section" id="about"><svg class="lady-drawing drawing-right" aria-hidden="true"><use href="#bucket-icon"/></svg><div class="container lady-about-grid"><div class="lady-portrait reveal"><img src="assets/lady-about.jpg" alt="Cleaner ready to care for your home" loading="lazy" width="520" height="640"><div class="lady-photo-label">Professional<br>home care.<br>Filipino warmth.</div></div><div class="lady-about-copy reveal"><p class="eyebrow">The Filipino Care touch</p><h2>Professional care<br>for your home</h2><p>It’s the little things that make a home feel cared for. Bring Filipino warmth and a thoughtful cleaning routine into your everyday life.</p><ul class="check-list"><li>Care for your everyday spaces</li><li>A routine that works for you</li><li>Personal attention to your priorities</li></ul><a class="button" href="services.html">Discover Our Services</a></div></div><div class="container lady-values reveal" id="clients"><div><strong>Home</strong><span>Thoughtful care</span></div><div><strong>You</strong><span>Personal attention</span></div><div><strong>Care</strong><span>Filipino warmth</span></div><div><strong>Life</strong><span>More time for you</span></div></div></section>
+<section class="lady-quote-band" id="pricing" aria-label="Find home care or cleaning work"><div class="container care-paths"><div class="care-path"><div><h2>Looking for a cleaner?</h2><p>A little help at home. More time for you.</p></div><button class="quote-outline" data-book="Regular cleaning" data-care-dialog="cleaner" aria-haspopup="dialog" aria-controls="content-dialog">Find a Cleaner</button></div><div class="care-path"><div><h2>Looking for work?</h2><p>Bring your skills and care to someone’s home.</p></div><button class="quote-outline" data-job data-care-dialog="work" aria-haspopup="dialog" aria-controls="content-dialog">Find work</button></div></div></section>
+<template id="care-application-template">{{job-form}}</template>
+<section class="lady-experts lady-section"><svg class="lady-drawing drawing-right" aria-hidden="true"><use href="#kitchen-icon"/></svg><div class="container expert-grid"><img class="expert-tall reveal" src="assets/lady-kitchen.jpg" alt="Cleaner caring for kitchen cabinets" loading="lazy" width="520" height="600"><div class="expert-right"><div class="expert-copy reveal"><p class="eyebrow">A cleaner home. A lighter day.</p><h2>Expert care<br>for a tidy home</h2><p>From busy kitchens to the rooms where you unwind, tell us what matters most. Let’s make your home a little more welcoming.</p></div><img class="expert-wide reveal" src="assets/lady-floor.jpg" alt="Carefully wiping a living room floor" loading="lazy" width="630" height="480"></div></div></section>
+{{contact-section}}
